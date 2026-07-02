@@ -48,7 +48,7 @@
   // Typing effect for hero alias
   const aliasEl = document.getElementById('hero-alias');
   const cursorEl = document.getElementById('hero-cursor');
-  const aliasText = 'alias';
+  const aliasText = 'Juan Carlos Quiroz Aguilar';
 
   function typeAlias() {
     let i = 0;
