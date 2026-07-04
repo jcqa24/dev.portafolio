@@ -591,6 +591,10 @@
     padding: 18px 20px;
   }
 
+  .miniature{
+    width: 5em;
+    height: 3em;
+  }
   .contact-link:hover {
     color: #00ff41;
     border-color: #00ff41;
